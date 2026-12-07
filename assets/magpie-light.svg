@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="364" viewBox="0 0 520 364" role="img" aria-labelledby="title desc">
-<title id="title">Magpie AI Usage Statistics</title><desc id="desc">LAST 30 DAYS: 2899005161 tokens, 108209 requests, 54 lifetime active days. Tokens equal input plus output.</desc>
+<title id="title">Magpie AI Usage Statistics</title><desc id="desc">LAST 30 DAYS: 2896426566 tokens, 107288 requests, 54 lifetime active days. Tokens equal input plus output.</desc>
 <defs><linearGradient id="accent"><stop stop-color="#7C3AED"/><stop offset=".55" stop-color="#6388EE"/><stop offset="1" stop-color="#0891B2"/></linearGradient><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7C3AED" stop-opacity=".25"/><stop offset="1" stop-color="#0891B2" stop-opacity=".015"/></linearGradient><radialGradient id="glow"><stop stop-color="#7C3AED" stop-opacity=".09"/><stop offset="1" stop-color="#F8FAFC" stop-opacity="0"/></radialGradient><clipPath id="card"><rect x=".5" y=".5" width="519" height="363" rx="16"/></clipPath></defs>
 <g clip-path="url(#card)"><rect width="520" height="364" fill="#F8FAFC"/><ellipse cx="416" cy="0" rx="338" ry="291.2" fill="url(#glow)"/><g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif"><path d="M26 29l7-9 7 9-7 9z" fill="url(#accent)"/>
 <text x="49" y="33" font-size="14" fill="#0F172A" font-weight="750" letter-spacing="2">MAGPIE</text>
@@ -7,7 +7,7 @@
 <path d="M26 46H494" stroke="#DBE3ED"/>
 <text x="26" y="79" font-size="30" fill="url(#accent)" font-weight="700" letter-spacing="-1">2.9B</text>
 <text x="26" y="96" font-size="9" fill="#53647B" letter-spacing="1">TOKENS</text>
-<text x="182" y="79" font-size="30" fill="#0F172A" font-weight="700" letter-spacing="-1">108K</text>
+<text x="182" y="79" font-size="30" fill="#0F172A" font-weight="700" letter-spacing="-1">107K</text>
 <text x="182" y="96" font-size="9" fill="#53647B" letter-spacing="1">REQUESTS</text>
 <text x="338" y="79" font-size="30" fill="#0F172A" font-weight="700" letter-spacing="-1">54</text>
 <text x="338" y="96" font-size="9" fill="#53647B" letter-spacing="1">ACTIVE DAYS · ALL TIME</text>
@@ -15,21 +15,21 @@
 <text x="14" y="119" font-size="9" fill="#53647B" letter-spacing="1.5">TOKEN ACTIVITY</text>
 <path d="M14 148H246" stroke="#DBE3ED" stroke-dasharray="2 5"/>
 <path d="M14 165H246" stroke="#DBE3ED" stroke-dasharray="2 5"/>
-<path d="M14,165 L14.00,164.60 L22.00,164.37 L30.00,164.18 L38.00,164.47 L46.00,164.48 L54.00,164.86 L62.00,164.79 L70.00,164.85 L78.00,164.74 L86.00,164.14 L94.00,164.40 L102.00,164.51 L110.00,163.12 L118.00,162.24 L126.00,159.86 L134.00,158.41 L142.00,161.00 L150.00,164.88 L158.00,163.37 L166.00,153.90 L174.00,139.40 L182.00,131.00 L190.00,132.41 L198.00,132.00 L206.00,159.59 L214.00,163.11 L222.00,164.77 L230.00,164.69 L238.00,163.23 L246.00,164.90 L246,165Z" fill="url(#area)"/>
-<polyline points="14.00,164.60 22.00,164.37 30.00,164.18 38.00,164.47 46.00,164.48 54.00,164.86 62.00,164.79 70.00,164.85 78.00,164.74 86.00,164.14 94.00,164.40 102.00,164.51 110.00,163.12 118.00,162.24 126.00,159.86 134.00,158.41 142.00,161.00 150.00,164.88 158.00,163.37 166.00,153.90 174.00,139.40 182.00,131.00 190.00,132.41 198.00,132.00 206.00,159.59 214.00,163.11 222.00,164.77 230.00,164.69 238.00,163.23 246.00,164.90" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M14,165 L14.00,164.37 L22.00,164.18 L30.00,164.47 L38.00,164.48 L46.00,164.86 L54.00,164.79 L62.00,164.85 L70.00,164.74 L78.00,164.14 L86.00,164.40 L94.00,164.51 L102.00,163.12 L110.00,162.24 L118.00,159.86 L126.00,158.41 L134.00,161.00 L142.00,164.88 L150.00,163.37 L158.00,153.90 L166.00,139.40 L174.00,131.00 L182.00,132.41 L190.00,132.00 L198.00,159.59 L206.00,163.11 L214.00,164.77 L222.00,164.69 L230.00,163.23 L238.00,164.66 L246.00,165.00 L246,165Z" fill="url(#area)"/>
+<polyline points="14.00,164.37 22.00,164.18 30.00,164.47 38.00,164.48 46.00,164.86 54.00,164.79 62.00,164.85 70.00,164.74 78.00,164.14 86.00,164.40 94.00,164.51 102.00,163.12 110.00,162.24 118.00,159.86 126.00,158.41 134.00,161.00 142.00,164.88 150.00,163.37 158.00,153.90 166.00,139.40 174.00,131.00 182.00,132.41 190.00,132.00 198.00,159.59 206.00,163.11 214.00,164.77 222.00,164.69 230.00,163.23 238.00,164.66 246.00,165.00" fill="none" stroke="url(#accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 </g>
 <g transform="translate(260 0)">
 <text x="14" y="119" font-size="9" fill="#53647B" letter-spacing="1.5">TOP MODELS</text>
 <text x="246" y="119" font-size="8" fill="#53647B" text-anchor="end" letter-spacing="1">% OF TOKENS</text>
 <text x="14" y="139" font-size="10" fill="#0F172A" >claude-opus-5.5</text>
-<rect x="132" y="132" width="72" height="5" rx="2.5" fill="#DBE3ED"/><rect x="132" y="132" width="33.97" height="5" rx="2.5" fill="url(#accent)"/>
-<text x="246" y="139" font-size="10" fill="#53647B" text-anchor="end">47.2%</text>
+<rect x="132" y="132" width="72" height="5" rx="2.5" fill="#DBE3ED"/><rect x="132" y="132" width="34.04" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="246" y="139" font-size="10" fill="#53647B" text-anchor="end">47.3%</text>
 <text x="14" y="161" font-size="10" fill="#0F172A" >claude-sonnet-5…</text>
-<rect x="132" y="154" width="72" height="5" rx="2.5" fill="#DBE3ED"/><rect x="132" y="154" width="26.09" height="5" rx="2.5" fill="url(#accent)"/>
-<text x="246" y="161" font-size="10" fill="#53647B" text-anchor="end">36.2%</text>
+<rect x="132" y="154" width="72" height="5" rx="2.5" fill="#DBE3ED"/><rect x="132" y="154" width="26.12" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="246" y="161" font-size="10" fill="#53647B" text-anchor="end">36.3%</text>
 <text x="14" y="183" font-size="10" fill="#0F172A" >gpt-6.2-astra</text>
-<rect x="132" y="176" width="72" height="5" rx="2.5" fill="#DBE3ED"/><rect x="132" y="176" width="3.04" height="5" rx="2.5" fill="url(#accent)"/>
-<text x="246" y="183" font-size="10" fill="#53647B" text-anchor="end">4.2%</text>
+<rect x="132" y="176" width="72" height="5" rx="2.5" fill="#DBE3ED"/><rect x="132" y="176" width="3.09" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="246" y="183" font-size="10" fill="#53647B" text-anchor="end">4.3%</text>
 </g>
 <text x="26" y="208" font-size="8" fill="#53647B" letter-spacing="1">DAILY TOKENS</text>
 <text x="494" y="208" font-size="8" fill="#53647B" text-anchor="end">LAST 53 WEEKS</text>
@@ -412,8 +412,9 @@
 <rect data-date="2026-12-04" data-col="51" data-row="4" data-level="1" x="477.32" y="269.36" width="6.67" height="6.67" rx="1.87" fill="#d2c3f2"><title>2026-12-04: 3802030 tokens</title></rect>
 <rect data-date="2026-12-05" data-col="51" data-row="5" data-level="1" x="477.32" y="277.70" width="6.67" height="6.67" rx="1.87" fill="#d2c3f2"><title>2026-12-05: 5191900 tokens</title></rect>
 <rect data-date="2026-12-06" data-col="51" data-row="6" data-level="1" x="477.32" y="286.04" width="6.67" height="6.67" rx="1.87" fill="#d2c3f2"><title>2026-12-06: 29525166 tokens</title></rect>
-<rect data-date="2026-12-07" data-col="52" data-row="0" data-level="1" x="485.66" y="236.00" width="6.67" height="6.67" rx="1.87" fill="#d2c3f2"><title>2026-12-07: 1624001 tokens</title></rect>
-<text x="26" y="310.37735849056605" font-size="8" fill="#53647B" >2025-12-08 → 2026-12-07</text>
+<rect data-date="2026-12-07" data-col="52" data-row="0" data-level="1" x="485.66" y="236.00" width="6.67" height="6.67" rx="1.87" fill="#d2c3f2"><title>2026-12-07: 5681853 tokens</title></rect>
+<rect data-date="2026-12-08" data-col="52" data-row="1" data-level="0" x="485.66" y="244.34" width="6.67" height="6.67" rx="1.87" fill="#eff0f4"><title>2026-12-08: 0 tokens</title></rect>
+<text x="26" y="310.37735849056605" font-size="8" fill="#53647B" >2025-12-08 → 2026-12-08</text>
 <text x="410" y="310.37735849056605" font-size="8" fill="#53647B" text-anchor="end">Less</text>
 <rect x="417" y="303.37735849056605" width="8" height="8" rx="2" fill="#eff0f4"/>
 <rect x="428" y="303.37735849056605" width="8" height="8" rx="2" fill="#d2c3f2"/>
@@ -422,6 +423,6 @@
 <rect x="461" y="303.37735849056605" width="8" height="8" rx="2" fill="#7c3aed"/>
 <text x="494" y="310.37735849056605" font-size="8" fill="#53647B" text-anchor="end">More</text>
 <path d="M26 327.37735849056605H494" stroke="#DBE3ED"/>
-<text x="26" y="346.37735849056605" font-size="8" fill="#53647B" letter-spacing="1">UPDATED 2026-12-07</text>
+<text x="26" y="346.37735849056605" font-size="8" fill="#53647B" letter-spacing="1">UPDATED 2026-12-08</text>
 <text x="494" y="346.37735849056605" font-size="8" fill="#53647B" text-anchor="end" letter-spacing="1">LOCAL → GITHUB</text></g></g><rect x=".5" y=".5" width="519" height="363" rx="16" fill="none" stroke="#DBE3ED"/>
 </svg>
